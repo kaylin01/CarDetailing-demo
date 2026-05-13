@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#060606" />
+<title>Contact & Booking — Midnight Auto Detail Durban</title>
+<meta name="description" content="Book your detail or request a quote. Located in Umhlanga, Durban — serving the KZN North Coast. WhatsApp, phone or contact form available." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://images.unsplash.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    colors: { obsidian:'#060606',carbon:'#0b0b0c',graphite:'#131316',steel:'#1c1c20',ash:'#2a2a30',silver:'#e7e7ea',champagne:'#c9a961',gold:'#e5c876',mutedfg:'#8a8a93' },
+    fontFamily: { display:['Syne','sans-serif'], body:['Inter','sans-serif'] },
+    boxShadow: { glow:'0 0 60px rgba(201, 169, 97, 0.18)' },
+  }}};
+</script>
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23060606' stroke='%23c9a961' stroke-width='6'/><text x='50' y='66' font-family='Syne,sans-serif' font-size='52' font-weight='800' fill='%23c9a961' text-anchor='middle'>M</text></svg>" />
+</head>
+<body class="no-tap">
+
+<div class="preloader">
+  <div class="flex flex-col items-center">
+    <div class="font-display text-2xl tracking-tight gradient-text">MIDNIGHT</div>
+    <div class="bar"></div>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav-shell">
+  <div class="container-wide flex items-center justify-between py-5">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="logo-mark"><span class="font-display text-champagne text-lg leading-none relative">M</span></span>
+      <span class="hidden sm:flex flex-col leading-tight">
+        <span class="font-display font-bold tracking-tight text-white text-[15px]">MIDNIGHT</span>
+        <span class="text-[9px] tracking-[0.35em] uppercase text-mutedfg">Auto Detail</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-10">
+      <a href="index.html" data-nav="index.html" class="nav-link">Home</a>
+      <a href="services.html" data-nav="services.html" class="nav-link">Services</a>
+      <a href="gallery.html" data-nav="gallery.html" class="nav-link">Gallery</a>
+      <a href="about.html" data-nav="about.html" class="nav-link">About</a>
+      <a href="contact.html" data-nav="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="flex items-center gap-4">
+      <a href="https://wa.me/27820000000" class="hidden md:inline-flex btn btn-primary">
+        WhatsApp Booking
+        <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <button class="lg:hidden hamburger" data-menu-toggle aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <div class="container-wide pt-28 pb-8 flex-1 flex flex-col">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="services.html" class="mobile-link">Services</a>
+    <a href="gallery.html" class="mobile-link">Gallery</a>
+    <a href="about.html" class="mobile-link">About</a>
+    <a href="contact.html" class="mobile-link">Contact</a>
+    <div class="mt-auto pt-10 flex flex-col gap-4">
+      <a href="#book" class="btn btn-primary w-full">Book a Detail</a>
+      <a href="https://wa.me/27820000000" class="btn btn-whatsapp w-full">WhatsApp Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- Page hero -->
+<section class="page-hero">
+  <div class="bg">
+    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2200&q=80" alt="Car at studio" />
+  </div>
+  <div class="glow-radial glow-amber" style="width:520px;height:520px;top:-100px;right:-200px;opacity:0.35;"></div>
+  <div class="container-wide relative z-10">
+    <div class="crumb mb-6" data-reveal>
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span class="text-white/80">Contact</span>
+    </div>
+    <div class="grid lg:grid-cols-12 gap-10 items-end">
+      <div class="lg:col-span-8">
+        <span class="eyebrow" data-reveal>Get In Touch</span>
+        <h1 class="headline-xl text-white mt-6 text-balance" data-reveal style="--reveal-delay:.1s;">
+          Let's bring your<br/>
+          <span class="gradient-text">car back to life.</span>
+        </h1>
+      </div>
+      <p class="body-lg lg:col-span-4 max-w-md" data-reveal style="--reveal-delay:.2s;">
+        Tell us about your vehicle. We'll get back to you within a few hours
+        with a tailored quote and the next available slot.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT GRID ============ -->
+<section id="book" class="section">
+  <div class="container-wide">
+    <div class="grid lg:grid-cols-12 gap-12">
+
+      <!-- Left: info -->
+      <aside class="lg:col-span-4 space-y-6" data-reveal>
+        <div class="lux-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3 class="font-display text-lg text-white mb-2">Studio Location</h3>
+          <p class="text-mutedfg text-sm leading-relaxed">
+            Unit 4, Park Lane Avenue<br/>
+            Umhlanga Ridge<br/>
+            Durban, KwaZulu-Natal, 4319
+          </p>
+          <a href="https://maps.google.com/?q=Park+Lane+Avenue+Umhlanga+Ridge+Durban" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-champagne text-sm mt-4 hover:underline">
+            Open in Google Maps
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </div>
+
+        <div class="lux-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h3 class="font-display text-lg text-white mb-2">Call or WhatsApp</h3>
+          <p class="text-mutedfg text-sm leading-relaxed">Quickest replies via WhatsApp during business hours.</p>
+          <div class="mt-4 space-y-2">
+            <a href="tel:+27820000000" class="block text-white hover:text-champagne text-sm transition-colors">+27 82 000 0000</a>
+            <a href="https://wa.me/27820000000" class="block text-champagne text-sm hover:underline">WhatsApp Chat</a>
+          </div>
+        </div>
+
+        <div class="lux-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+          <h3 class="font-display text-lg text-white mb-2">Email</h3>
+          <a href="mailto:hello@midnightautodetail.co.za" class="text-mutedfg text-sm hover:text-champagne transition-colors">hello@midnightautodetail.co.za</a>
+        </div>
+
+        <div class="lux-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3 class="font-display text-lg text-white mb-3">Studio Hours</h3>
+          <ul class="text-mutedfg text-sm space-y-2">
+            <li class="flex justify-between"><span>Mon – Fri</span><span class="text-white">08:00 – 17:30</span></li>
+            <li class="flex justify-between"><span>Saturday</span><span class="text-white">08:00 – 14:00</span></li>
+            <li class="flex justify-between"><span>Sunday</span><span class="text-champagne">By appointment</span></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Right: form -->
+      <div class="lg:col-span-8" data-reveal style="--reveal-delay:.1s;">
+        <div class="lux-card !p-8 md:!p-12">
+          <span class="eyebrow">Booking Enquiry</span>
+          <h2 class="headline-md text-white mt-4 mb-2">Tell us about your vehicle.</h2>
+          <p class="text-mutedfg text-sm mb-10">We'll respond within a few hours during business hours.</p>
+
+          <form data-form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="field-label" for="fname">First Name</label>
+              <input class="lux-input" type="text" id="fname" name="fname" placeholder="Sibusiso" required />
+            </div>
+            <div>
+              <label class="field-label" for="lname">Last Name</label>
+              <input class="lux-input" type="text" id="lname" name="lname" placeholder="Ndlovu" required />
+            </div>
+            <div>
+              <label class="field-label" for="email">Email Address</label>
+              <input class="lux-input" type="email" id="email" name="email" placeholder="you@email.co.za" required />
+            </div>
+            <div>
+              <label class="field-label" for="phone">Phone Number</label>
+              <input class="lux-input" type="tel" id="phone" name="phone" placeholder="+27 82 000 0000" required />
+            </div>
+            <div>
+              <label class="field-label" for="vehicle">Vehicle Make &amp; Model</label>
+              <input class="lux-input" type="text" id="vehicle" name="vehicle" placeholder="BMW M4 Competition" />
+            </div>
+            <div>
+              <label class="field-label" for="service">Service Required</label>
+              <select class="lux-select" id="service" name="service">
+                <option value="">Select a service…</option>
+                <option>Ceramic Coating</option>
+                <option>Paint Correction</option>
+                <option>Paint Protection Film (PPF)</option>
+                <option>Full Signature Detail</option>
+                <option>Interior Detail</option>
+                <option>Maintenance Wash</option>
+                <option>Multiple / Unsure</option>
+              </select>
+            </div>
+            <div class="md:col-span-2">
+              <label class="field-label" for="location">Preferred Location</label>
+              <select class="lux-select" id="location" name="location">
+                <option>Midnight Studio — Umhlanga</option>
+                <option>Mobile — Durban North</option>
+                <option>Mobile — Umhlanga / La Lucia</option>
+                <option>Mobile — Ballito</option>
+                <option>Mobile — Hillcrest / Kloof</option>
+                <option>Mobile — Other (please describe)</option>
+              </select>
+            </div>
+            <div class="md:col-span-2">
+              <label class="field-label" for="msg">Additional Details</label>
+              <textarea class="lux-textarea" id="msg" name="msg" placeholder="Tell us about your car's condition, any specific concerns, or preferred dates."></textarea>
+            </div>
+            <div class="md:col-span-2 flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-2">
+              <button type="submit" class="btn btn-primary">
+                Send Enquiry
+                <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <p class="text-mutedfg text-xs leading-relaxed">By submitting, you agree to be contacted regarding your enquiry. We never share your information.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section class="relative pb-32">
+  <div class="container-wide">
+    <div class="rounded-3xl overflow-hidden border border-white/10 relative" data-reveal>
+      <!-- Google Maps embed placeholder — replace src in production with API embed -->
+      <div class="relative aspect-[21/9] bg-graphite">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=31.075%2C-29.736%2C31.105%2C-29.716&amp;layer=mapnik&amp;marker=-29.726%2C31.090"
+          class="w-full h-full grayscale brightness-[0.6] contrast-[1.1]"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Midnight Auto Detail location map"
+          style="border:0; filter: invert(0.92) hue-rotate(180deg) brightness(0.95) saturate(0.4);">
+        </iframe>
+
+        <!-- Pin overlay -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+          <div class="relative">
+            <div class="absolute inset-0 rounded-full border border-champagne/40 animate-ping" style="width:120px;height:120px;left:-44px;top:-44px;"></div>
+            <div class="w-8 h-8 rounded-full bg-champagne shadow-[0_0_30px_rgba(201,169,97,0.7)] flex items-center justify-center">
+              <div class="w-2 h-2 rounded-full bg-obsidian"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info card -->
+        <div class="absolute bottom-6 left-6 md:bottom-10 md:left-10 glass-strong rounded-2xl p-6 max-w-sm">
+          <div class="eyebrow mb-3">Midnight Studio</div>
+          <h3 class="font-display text-xl text-white mb-2">Umhlanga, Durban</h3>
+          <p class="text-mutedfg text-sm leading-relaxed mb-4">Unit 4, Park Lane Avenue, Umhlanga Ridge — 5 minutes from the M4 highway.</p>
+          <a href="https://maps.google.com/?q=Park+Lane+Avenue+Umhlanga+Ridge+Durban" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-champagne text-sm hover:underline">
+            Get Directions
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHATSAPP CTA ============ -->
+<section class="section pt-0 relative overflow-hidden">
+  <div class="glow-radial glow-warm" style="width:600px;height:600px;top:-100px;left:50%;transform:translateX(-50%);opacity:0.5;"></div>
+  <div class="container-tight relative z-10">
+    <div class="glass-strong rounded-[28px] p-10 md:p-16 text-center relative overflow-hidden">
+      <div class="absolute inset-0 opacity-15">
+        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=2000&q=80" alt="" class="w-full h-full object-cover" />
+        <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(6,6,6,0.7), rgba(6,6,6,0.95));"></div>
+      </div>
+      <div class="relative z-10 max-w-2xl mx-auto">
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gradient-to-br from-[#25d366] to-[#128c7e] mb-6 shadow-lg" data-reveal>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.4C18.3 1.2 15.3 0 12.1 0 5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
+        </div>
+        <h2 class="headline-lg text-white text-balance" data-reveal style="--reveal-delay:.1s;">
+          Prefer a quick chat?<br/>
+          <span class="gradient-text">WhatsApp us directly.</span>
+        </h2>
+        <p class="body-lg mt-6" data-reveal style="--reveal-delay:.2s;">
+          Send us a photo of your vehicle and we'll come back with an indicative quote in minutes.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 mt-8" data-reveal style="--reveal-delay:.3s;">
+          <a href="https://wa.me/27820000000" class="btn btn-whatsapp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.4C18.3 1.2 15.3 0 12.1 0 5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <a href="tel:+27820000000" class="btn btn-ghost">Call +27 82 000 0000</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container-wide">
+    <div class="grid lg:grid-cols-12 gap-12 mb-16">
+      <div class="lg:col-span-5">
+        <a href="index.html" class="flex items-center gap-3 mb-6">
+          <span class="logo-mark"><span class="font-display text-champagne text-lg leading-none">M</span></span>
+          <div class="flex flex-col leading-tight">
+            <span class="font-display font-bold tracking-tight text-white text-base">MIDNIGHT</span>
+            <span class="text-[9px] tracking-[0.35em] uppercase text-mutedfg">Auto Detail</span>
+          </div>
+        </a>
+        <p class="text-mutedfg max-w-sm leading-relaxed mb-8">Durban's premium automotive detailing studio. Ceramic coatings, paint correction and PPF for the cars you love most.</p>
+        <div class="flex gap-3">
+          <a href="#" class="social-btn" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.2c0-1 .3-1.7 1.8-1.7H17V2.4C16.6 2.3 15.4 2.2 14 2.2c-3 0-5 1.8-5 5.1V9.5H6V13h3v9h4.5z"/></svg></a>
+          <a href="https://wa.me/27820000000" class="social-btn" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.4C18.3 1.2 15.3 0 12.1 0 5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg></a>
+        </div>
+      </div>
+      <div class="lg:col-span-2"><h4 class="text-white font-semibold text-sm tracking-[0.2em] uppercase mb-5">Studio</h4>
+        <a href="index.html" class="footer-link">Home</a><a href="services.html" class="footer-link">Services</a><a href="gallery.html" class="footer-link">Gallery</a><a href="about.html" class="footer-link">About</a><a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <div class="lg:col-span-2"><h4 class="text-white font-semibold text-sm tracking-[0.2em] uppercase mb-5">Services</h4>
+        <a href="services.html#ceramic" class="footer-link">Ceramic Coating</a><a href="services.html#correction" class="footer-link">Paint Correction</a><a href="services.html#ppf" class="footer-link">PPF</a><a href="services.html#interior" class="footer-link">Interior Detail</a><a href="services.html#maintenance" class="footer-link">Maintenance Wash</a>
+      </div>
+      <div class="lg:col-span-3"><h4 class="text-white font-semibold text-sm tracking-[0.2em] uppercase mb-5">Visit</h4>
+        <p class="text-mutedfg text-sm leading-relaxed mb-4">Unit 4, Park Lane Avenue<br/>Umhlanga Ridge, Durban<br/>KwaZulu-Natal, 4319</p>
+        <p class="text-mutedfg text-sm leading-relaxed mb-4"><span class="text-white">+27 82 000 0000</span><br/>hello@midnightautodetail.co.za</p>
+        <p class="text-mutedfg text-sm leading-relaxed">Mon – Fri &nbsp; 08:00 – 17:30<br/>Sat &nbsp; 08:00 – 14:00<br/>Sun &nbsp; By appointment</p>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-8">
+      <p class="text-mutedfg text-xs tracking-wider">© <span data-year>2025</span> Midnight Auto Detail. All rights reserved.</p>
+      <p class="text-mutedfg text-xs tracking-wider">Crafted in Durban &middot; South Africa</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/27820000000" class="fab-whatsapp" aria-label="Chat on WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.4C18.3 1.2 15.3 0 12.1 0 5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
+</a>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
