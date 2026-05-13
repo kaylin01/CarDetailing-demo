@@ -28,6 +28,8 @@
 html {
   scroll-behavior: smooth;
   background: var(--obsidian);
+  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -35,6 +37,8 @@ body {
   background: var(--obsidian);
   color: var(--silver);
   overflow-x: hidden;
+  overflow-x: clip;
+  width: 100%;
   font-weight: 400;
   letter-spacing: -0.005em;
 }
@@ -147,6 +151,8 @@ body {
 .section {
   position: relative;
   padding: clamp(80px, 11vw, 160px) 0;
+  overflow: hidden;
+  overflow: clip;
 }
 
 .container-tight {
@@ -1255,6 +1261,7 @@ body {
   position: relative;
   padding: 200px 0 110px;
   overflow: hidden;
+  overflow: clip;
   isolation: isolate;
   border-bottom: 1px solid var(--line);
 }
